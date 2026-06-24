@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flowers For You 🌸</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="loading">
+        <div class="spinner"></div>
+        <p>Loading Magic...</p>
+    </div>
+
+    <div id="landing" class="screen active">
+        <div class="glass-panel">
+            <h1>Flowers For You <span class="flower-icon">🌸</span></h1>
+            <p class="subtitle">Distance means so little when someone means so much. A magical garden blooming across the miles, just for you.</p>
+            
+            <form id="nameForm">
+                <div class="input-group">
+                    <input type="text" id="nameInput" placeholder=" " required autocomplete="off">
+                    <label for="nameInput">Enter Your Name</label>
+                    <div class="input-glow"></div>
+                </div>
+                
+                <button type="submit" id="showBtn" class="glow-button">
+                    <span>Show My Flowers</span>
+                    <div class="ripple"></div>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <div id="garden" class="screen">
+        <canvas id="canvas"></canvas>
+        <div class="garden-ui">
+            <h2 id="greetingText">These flowers are for you, <span id="userNameDisplay"></span> <span class="heart">❤️</span></h2>
+            
+            <div class="flower-selector" id="flowerSelector">
+                <button class="flower-btn active" data-flower="0">Roses</button>
+                <button class="flower-btn" data-flower="1">Sunflower</button>
+                <button class="flower-btn" data-flower="2">Lotus</button>
+                <button class="flower-btn" data-flower="3">Lily</button>
+                <button class="flower-btn" data-flower="4">Orchids</button>
+            </div>
+
+            <div class="controls" style="margin-top: 15px;">
+                <button id="musicBtn" class="control-btn">🎵 Play Romantic Music</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Hidden YouTube Player for Dandelions Instrumental -->
+    <div id="player" style="display:none;"></div>
+    
+    <script src="https://www.youtube.com/iframe_api"></script>
+    <script src="script.js"></script>
+</body>
+</html>
